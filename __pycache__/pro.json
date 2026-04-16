@@ -1,0 +1,8 @@
+{
+    "testing.automaticallyOpenPeekViewDuringAutoRun": true,
+    "testing.followRunningTest": true,
+    "terminal.integrated.focusAfterRun": "terminal",
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.runInTerminal": true
+}

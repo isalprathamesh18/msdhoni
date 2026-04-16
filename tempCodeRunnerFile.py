@@ -1,0 +1,1 @@
+    print(f"the number {n} is odd")
